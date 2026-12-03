@@ -63,7 +63,7 @@ Example of output log terminal simulation:
 [LLM -> NORMALIZER] Raw: "Use API and streaming TTS." -> Normalized: "Use API and TTS streaming."
 [TTS] First audio chunk emitted at t=2.11s
 [TTFA]: 630.0 ms (target <= 650 ms) [OK]
-```text
+```
 
 #### License
 
