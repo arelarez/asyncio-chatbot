@@ -27,19 +27,28 @@ Audio Input (PCM Frame)
 ## Installation & Setup
 
 # 1. Clone repository
-git clone [https://github.com/arelarez/asyncio-chatbot](https://github.com/arelarez/asyncio-chatbot)<username>/async-vlm-voice-chatbot.git
+git clone [https://github.com/arelarez/asyncio-chatbot](https://github.com/arelarez/asyncio-chatbot)<arelarez>/https://github.com/arelarez/asyncio-chatbot
 cd async-vlm-voice-chatbot
 
 # 2. Create and activate a virtual environment
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate  # On Windows (Command Prompt/PowerShell): .venv\Scripts\activate
+```
 
 # 3. Upgrade pip and install main dependencies
+
+```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
 
 # 4. Copy environment configuration template
+
+```bash
 cp .env.example .env
+```
 
 ## requirement.txt
 
