@@ -27,7 +27,7 @@ Audio Input (PCM Frame)
 ## Installation & Setup
 
 # 1. Clone repository
-git clone [https://github.com/](https://github.com/)<username>/async-vlm-voice-chatbot.git
+git clone [https://github.com/arelarez/asyncio-chatbot](https://github.com/arelarez/asyncio-chatbot)<username>/async-vlm-voice-chatbot.git
 cd async-vlm-voice-chatbot
 
 # 2. Create and activate a virtual environment
