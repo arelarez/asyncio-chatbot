@@ -26,27 +26,20 @@ Audio Input (PCM Frame)
 
 ## Installation & Setup
 
+```bash
 # 1. Clone repository
 git clone [https://github.com/arelarez/asyncio-chatbot](https://github.com/arelarez/asyncio-chatbot)<arelarez>/https://github.com/arelarez/asyncio-chatbot
 cd async-vlm-voice-chatbot
 
 # 2. Create and activate a virtual environment
-
-```bash
 python3 -m venv .venv
 source .venv/bin/activate  # On Windows (Command Prompt/PowerShell): .venv\Scripts\activate
-```
 
 # 3. Upgrade pip and install main dependencies
-
-```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-```
 
 # 4. Copy environment configuration template
-
-```bash
 cp .env.example .env
 ```
 
@@ -58,4 +51,25 @@ torch>=2.2.0
 transformers>=4.45.0
 faster-whisper>=1.0.0
 python-dotenv>=1.0.0
+```
+
+Example of output log terminal simulation:
+
+```text
+[VAD] Speech started at t=0.12s
+[VAD] Short pause (0.26s) -> partial transcript: "explain the integration of api and tts"
+[TURN] Semantically incomplete -> extending wait window
+[VAD] Speech ended at t=1.48s -> committed transcript: "explain the integration of api and tts"
+[LLM -> NORMALIZER] Raw: "Use API and streaming TTS." -> Normalized: "Use API and TTS streaming."
+[TTS] First audio chunk emitted at t=2.11s
+[TTFA]: 630.0 ms (target <= 650 ms) [OK]
+```text
+
+#### License
+
+```text
+<ElicitationsGroup message="To complete this portfolio repository further:">
+  <Elicitation label="Set up repository folder structure & src/ modules" query="Create a neat GitHub directory structure for the Asynchronous VLM Voice Chatbot project along with the main module file framework in the src/ folder."/>
+  <Elicitation label="Add VLM benchmark & architecture section" query="Expand the README section of the Asynchronous VLM Voice Chatbot with an explanation of visual/multimodal input integration and latency benchmark metrics."/>
+</ElicitationsGroup>
 ```
